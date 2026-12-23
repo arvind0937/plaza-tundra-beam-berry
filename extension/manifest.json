@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Fold",
+  "version": "1.0.0",
+  "description": "Reorder tabs by domain and stack matching sites into groups.",
+  "permissions": ["tabs", "tabGroups", "storage", "contextMenus"],
+  "action": {
+    "default_title": "Fold tabs",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "sort-domain": {
+      "suggested_key": {
+        "default": "Alt+Shift+D",
+        "mac": "Alt+Shift+D"
+      },
+      "description": "Sort tabs in this window by domain"
+    },
+    "group-domain": {
+      "suggested_key": {
+        "default": "Alt+Shift+G",
+        "mac": "Alt+Shift+G"
+      },
+      "description": "Group tabs in this window by domain"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
